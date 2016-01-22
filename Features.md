@@ -23,7 +23,7 @@ The output is:
 * `-i`: only this parameter is required, the others are optional.
 The parameter `-i` is necessary for the two input pdb files for evalutate the optimal structural superimposition. Example:
 
-	PdbSuperimposition -i file1.pdb file2.pdb
+		Superimposition -i file1.pdb file2.pdb
 
 The output consists of a view of all scores on the terminal, together with the generated pdb files for the superimposition, located in the directory the program was run.
 
@@ -34,4 +34,5 @@ The output consists of a view of all scores on the terminal, together with the g
 * `[-m]`
 * `[-g]`
 * `[-t]`  
-with the last four parameters it is possible to calculate one or more available scores, excluding others.
+
+With the last four parameters it is possible to calculate one or more available scores, excluding others.
