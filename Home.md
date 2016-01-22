@@ -6,7 +6,10 @@ The version 3.1.0 it is available [here](https://bitbucket.org/eigen/eigen/downl
 The last stable version, but under MPL licence, it is available [here](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 
 
-## References
+
+
+
+### References
 [1] Scoring function for automated assessment of protein structure template quality.  
 Zhang Y, Skolnick J.  
 Proteins. 2004 Dec 1;57(4):702-10.
