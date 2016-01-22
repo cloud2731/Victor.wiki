@@ -1,4 +1,4 @@
-With this project it is possibile to evaluate the optimal structural superimposition[1] between two pdb files by the scores value of RMSD, MaxSub[2], TM[1], GDT_TS[3], and get the pdb files of the optimal superimposition.
+With this project it is possibile to evaluate the optimal structural superimposition[1][2] between two pdb files by the scores value of RMSD, MaxSub[3], TM[1], GDT_TS[4], and get the pdb files of the optimal superimposition.
 
 This project uses an external library "Eigen" (version 3.1.0), under licence LGPL3+. The library is already available in the project and do not have to install anything. The stable version used is 24/06/2012, as from version 3.1.1 of 22/07/2012 the librery goes under MPL licence.
 
@@ -11,9 +11,12 @@ The last stable version, but under MPL licence, it is available [here](http://ei
 Zhang Y, Skolnick J.  
 Proteins. 2004 Dec 1;57(4):702-10.
 
-[2] MaxSub: an automated measure for the assessment of protein structure prediction quality.  
+[2] Kabsch algorithm  
+[https://en.wikipedia.org/wiki/Kabsch_algorithm](https://en.wikipedia.org/wiki/Kabsch_algorithm)
+
+[3] MaxSub: an automated measure for the assessment of protein structure prediction quality.  
 Siew N, Elofsson A, Rychlewski L, Fischer D.  
 Bioinformatics. 2000 Sep;16(9):776-85.  
 
-[3] http://predictioncenter.org/casp/casp7/public/doc/LCS_GDT.README  
+[4] http://predictioncenter.org/casp/casp7/public/doc/LCS_GDT.README  
 Manuale ClusCo (file pdf)
