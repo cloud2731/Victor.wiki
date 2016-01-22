@@ -1,8 +1,8 @@
-After download this project, install it and set se environment variables (like in [Victor page](http://protein.bio.unipd.it/victor/index.php/Installation)), you can use the command:
+After downloading the project, install it and set the environment variables (as described in [Victor page](http://protein.bio.unipd.it/victor/index.php/Installation)). You can then use the command:
 
 	PdbSuperimposition
 
-Running the program without parameter or with the option `-h`, it will be possible to read the description and the indications of how to use it.
+Running the program without any parameters or with the option `-h` will show the description and the indications of how to use it.
 
 The output is:
 
@@ -21,11 +21,11 @@ The output is:
 
 ##Required parameter
 * `-i`: only this parameter is required, the others are optional.
-The parameter `-i` is necessary for the two input pdb files for evalutate the optimal structural superimposition. Exemple:
+The parameter `-i` is necessary for the two input pdb files for evalutate the optimal structural superimposition. Example:
 
 	PdbSuperimposition -i file1.pdb file2.pdb
 
-The output consists of all scores view on the terminal, while in the position where you have running the program, will be generated the pdb files of the superimposition.
+The output consists of a view of all scores on the terminal, together with the generated pdb files for the superimposition, located in the directory the program was run.
 
 ##Optional parameters
 * `[-L <seed>]`: it is possible to choose with an integer number the length of the initial seeds for the MaxSub algorithm. If the parameter is omitted the default number is 4;  
