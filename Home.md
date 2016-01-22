@@ -1,6 +1,6 @@
 With this project it is possibile to evaluate the optimal structural superimposition[1][2] between two pdb files through the scores given by RMSD, MaxSub[3], TM[1], GDT_TS[4], and obtain the pdb files with the optimal superimposition.
 
-This project uses an external library "Eigen" (version 3.1.0), under licence LGPL3+. The library is already included in the project and do not have to be installed separately. The (stable) version used is from 24/06/2012, as from version 3.1.1 of 22/07/2012 the library goes under MPL licence.
+This project uses an external library "Eigen" (version 3.1.0), under licence LGPL3+. The library is already included in the project and does not have to be installed separately. The (stable) version used is from 24/06/2012, as from version 3.1.1 of 22/07/2012 the library goes under MPL licence.
 
 The version 3.1.0 is available [here](https://bitbucket.org/eigen/eigen/downloads), last updated with bug fixes and built in January 2014.  
 The last stable version (released under the MPL licence) is available [here](http://eigen.tuxfamily.org/index.php?title=Main_Page)
